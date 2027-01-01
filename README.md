@@ -15,7 +15,7 @@
 
 CS senior at **UMass Amherst** (3.83 GPA, Dean's List 4×) building AI-powered and full-stack products. I like finding the real bottleneck first, then fixing it with the simplest design that holds up.
 
-**Right now** I'm focused on agentic systems, RAG pipelines, and the backend infrastructure that keeps them reliable. I'm also building [**PathCite**](https://github.com/asayenju/PathCite-AI-Pathology-Assistant), a research-use pathology assistant that classifies colorectal tissue patches and fact-checks doctors' claims in consultation transcripts against cancer evidence. I'm looking for new grad software engineering roles starting 2027.
+**Right now** I'm focused on agentic systems, RAG pipelines, and the backend infrastructure that keeps them reliable. I'm also building [**PathCite**](https://github.com/asayenju/PathCite-AI-Pathology-Assistant), a research-use pathology assistant that classifies colorectal tissue patches and fact-checks doctors' claims in consultation transcripts against cancer evidence. I also made [**yousure**](https://github.com/asayenju/yousure), a Claude Code plugin that asks you to confirm an agent's riskiest assumptions before it opens a pull request. I'm looking for new grad software engineering roles starting 2027.
 
 📍 Amherst, MA
 
